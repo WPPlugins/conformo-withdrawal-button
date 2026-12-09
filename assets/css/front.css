@@ -1,0 +1,12 @@
+.conformo-footer-link{text-align:center;font-size:.875em;margin:.5em 0}
+.conformo-wd{max-width:640px}
+.conformo-wd .form-row label{display:block;font-weight:600;margin-bottom:.25em}
+.conformo-wd .form-row input,.conformo-wd .form-row select,.conformo-wd .form-row textarea{width:100%;box-sizing:border-box}
+.conformo-wd__summary th{text-align:left;width:40%}
+.conformo-wd__actions .button{margin-right:.5em}
+.conformo-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.conformo-omnibus{display:block;font-size:.8em;font-weight:400;opacity:.85;margin-top:.25em}
+.conformo-omnibus--listing{font-size:.75em}
+.conformo-gpsr__item{margin-bottom:.75em}
+.conformo-gpsr--block{border:1px solid rgba(0,0,0,.12);border-radius:4px;padding:.75em 1em;margin:1em 0;font-size:.9em}
+.conformo-gpsr__title{font-weight:700;margin:0 0 .5em}
